@@ -1,4 +1,3 @@
-# 📅 Appointments Table Documentation
 
 ## Overview
 The `appointments` table manages the scheduling system between patients and doctors. It tracks appointment status, timing, and includes metadata about who created the appointment (for administrative purposes).

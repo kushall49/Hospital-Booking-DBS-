@@ -75,7 +75,7 @@ VALUES (
 
 -- ============================================
 -- 3. USER LOGIN FLOW
--- ============================================
+-- ========================== ==================
 
 -- Check if user exists and get credentials
 SELECT id, email, password, role, active 
